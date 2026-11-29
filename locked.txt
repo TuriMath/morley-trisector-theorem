@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+de7fd3746587b79cbcce50ebf942ef8a19ce6ae0e5673b38196a900210aa8986  Theorems/MorleyTrisector/A.lean
+60789353acc102a1485c697b2217ef314a0abac22b6e9e5aaa86228d93366367  Theorems/MorleyTrisector/B.lean
+d713c58967a8c43104e5a01f2ee1c2039619b35f8bee44e5a3e6431bcb90ad2f  Theorems/MorleyTrisector/Equiv.lean
