@@ -2,3 +2,4 @@
 import Theorems.MorleyTrisector.A
 import Theorems.MorleyTrisector.B
 import Theorems.MorleyTrisector.Equiv
+import Theorems.MorleyTrisector.Proof
