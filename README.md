@@ -21,7 +21,7 @@ This is a machine-checked proof in Lean 4 and Mathlib, from [TuriMath](https://g
 
 ## How it was proved
 
-Proved in C then transported to statement A via the locked Equiv. Counter-clockwise triangle: arguments of (C-A)/(B-A), (A-B)/(C-B), (B-C)/(A-C) are 3a,3b,3c with a+b+c=pi/3. Adjacent trisector pair meets at X0+(X1-X0)*K(e^{ia},e^{ib}), K X Y = X^2(1-Y^2)/(1-X^2Y^2) (sine rule), so IsMorley characterises the points; equilaterality is the polynomial identity R-P = e^{i pi/3}(Q-P) modulo (uvw)^2-uvw+1=0 (certificate found with sympy, checked by field_simp/ring). Clockwise case = counter-clockwise case for (B,A,C). Does not use any Morley-type Mathlib lemma (none exists).
+Proved for statement B, then transported to statement A via the locked Equiv (`equiv.mpr`). Counter-clockwise triangle: arguments of (C-A)/(B-A), (A-B)/(C-B), (B-C)/(A-C) are 3a,3b,3c with a+b+c=pi/3. Adjacent trisector pair meets at X0+(X1-X0)*K(e^{ia},e^{ib}), K X Y = X^2(1-Y^2)/(1-X^2Y^2) (sine rule), so the Morley points are exactly these; equilaterality is the polynomial identity R-P = e^{i pi/3}(Q-P) modulo (uvw)^2-uvw+1=0 (certificate found with sympy, checked by field_simp/ring). Clockwise case = counter-clockwise case for (B,A,C). Does not use any Morley-type Mathlib lemma (none exists).
 
 Mathlib lemmas used: `Complex.arg_mul_coe_angle`, `Complex.arg_div_coe_angle`, `Complex.arg_mul_cos_add_sin_mul_I`, `Complex.norm_mul_exp_arg_mul_I`, `Complex.arg_inv`, `Complex.angle_eq_abs_arg`, `Real.Angle.angle_eq_iff_two_pi_dvd_sub`, `Real.sin_pos_of_pos_of_lt_pi`, `Complex.norm_exp_ofReal_mul_I`, `AffineEquiv.affineIndependent_iff`, `LinearIsometry.angle_map`, `EuclideanGeometry.collinear_of_angle_eq_zero`.
 
